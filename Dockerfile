@@ -1,6 +1,6 @@
 FROM docker.io/wordpress:cli-php8.3@sha256:a4fff017eb08c03187e90fe52d4bff8d3a4d4a5103de05829a6e747c4ca3056e AS cli
 
-FROM docker.io/wordpress:7.1.4-php8.3-fpm-alpine@sha256:cd4918485d21419a2bbedb5344336f6a5a6366a7a624a32f306cfb50568384ea
+FROM docker.io/wordpress:7.2.0-php8.3-fpm-alpine@sha256:700314afc8a731283ca64bb0060a661cd29a3248a144960c9b9ebe4ab1b7940a
 
 WORKDIR /usr/src/wordpress
 RUN cp -s wp-config-docker.php wp-config.php
